@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrackMyNutrition</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>TrackMyNutrition 🥗</h1>
+            <p>Upload a food image to discover its calories!</p>
+        </header>
+
+        <main>
+            <div class="upload-area" id="uploadArea">
+                <input type="file" id="fileInput" accept="image/*" hidden>
+                <div class="icon-container">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png" alt="Upload Icon" width="60">
+                </div>
+                <h3>Drag & Drop or Click to Upload</h3>
+                <p>Supports JPG, PNG</p>
+                <div id="preview-container" class="hidden">
+                    <img id="image-preview" src="" alt="Preview">
+                </div>
+            </div>
+
+            <button id="analyzeBtn" class="primary-btn hidden">Analyze Dish</button>
+
+            <div id="result-card" class="result-card hidden">
+                <div class="loader hidden" id="loader"></div>
+                <div class="result-content" id="resultContent">
+                    <h2 id="dish-name">Pizza</h2>
+                    <div class="calorie-badge">
+                        <span id="calorie-count">266</span> kcal
+                    </div>
+                    <p class="confidence">Confidence: <span id="confidence-val">98%</span></p>
+                    <p class="note" id="note">Generic Information</p>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
